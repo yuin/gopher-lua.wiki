@@ -7,6 +7,7 @@ Machine: i5-2520M, 8GB, Windows7
 
 - `otto <https://github.com/robertkrimen/otto>`_
 - `anko <https://github.com/mattn/anko>`_
+- `agora <https://github.com/PuerkitoBio/agora/>`_
 - GopherLua
 
 ================ ========================= 
@@ -14,6 +15,7 @@ Machine: i5-2520M, 8GB, Windows7
 ================ ========================= 
  otto              0m24.848s
  anko              0m20.207s
+ agora             0m9.304s
  GopherLua         0m1.248s
 ================ =========================
 
@@ -59,6 +61,36 @@ fib.ank
        real    0m20.207s
        user    0m0.030s
        sys     0m0.078s
+
+fib.agr
+
+.. code-block:: 
+
+    fmt := import("fmt")
+    
+    func fib(n) {
+      if n < 2 {
+        return n
+      }
+      return fib(n-2) + fib(n-1)
+    }
+    
+    fmt.Println(fib(30))
+
+.. code-block:: bash
+
+    $ time agora run fib.agr
+    832040
+    
+    = nil (runtime.null)
+    
+    real    0m9.304s
+    user    0m0.000s
+    sys     0m0.093s
+
+
+
+
 
 fib.lua
 
