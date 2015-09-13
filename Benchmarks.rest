@@ -4,6 +4,7 @@ fib(35)
 Performance measurements in script languages on Go.
 
 Machine: Ubuntu14.04 vCPU:1, Memory:512MB on i5-2520M, 4GB, Windows7
+
 Go version: 1.5
 
 - `otto <https://github.com/robertkrimen/otto>`_
