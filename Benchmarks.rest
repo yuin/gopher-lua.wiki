@@ -1,22 +1,25 @@
 ----------------------------------------------------------------
-fib(30) 
+fib(35) 
 ----------------------------------------------------------------
 Performance measurements in script languages on Go.
 
-Machine: i5-2520M, 8GB, Windows7
+Machine: Ubuntu14.04 vCPU:1, Memory:512MB on i5-2520M, 4GB, Windows7
+Go version: 1.5
 
 - `otto <https://github.com/robertkrimen/otto>`_
 - `anko <https://github.com/mattn/anko>`_
 - `agora <https://github.com/PuerkitoBio/agora/>`_
+- `go-lua <https://github.com/Shopify/go-lua>`_
 - GopherLua
 
 ================ ========================= 
  prog              time
 ================ ========================= 
- otto              0m24.848s
- anko              0m20.207s
- agora             0m9.304s
- GopherLua         0m1.248s
+ otto              277.96s
+ anko              218.47s
+ agora             129.12s
+ go-lua            13.48s
+ GopherLua         9.82s
 ================ =========================
 
 fib.js
@@ -32,12 +35,9 @@ fib.js
 
 .. code-block:: bash
 
-       $ time otto fib.js
-       832040
-       
-       real    0m24.848s
-       user    0m0.015s
-       sys     0m0.078s
+        % time otto fib.js
+        9227465
+        otto fib.js  277.96s user 0.25s system 99% cpu 4:38.73 total
 
 fib.ank
 
@@ -54,13 +54,9 @@ fib.ank
 
 .. code-block:: bash
 
-       $ time anko fib.ank
-       
-       832040
-       
-       real    0m20.207s
-       user    0m0.030s
-       sys     0m0.078s
+        % time anko fib.ank
+        9227465
+        anko fib.ank  218.47s user 0.20s system 99% cpu 3:39.07 total
 
 fib.agr
 
@@ -79,18 +75,11 @@ fib.agr
 
 .. code-block:: bash
 
-    $ time agora run fib.agr
-    832040
-    
-    = nil (runtime.null)
-    
-    real    0m9.304s
-    user    0m0.000s
-    sys     0m0.093s
-
-
-
-
+         % time agora run fib.agr
+        9227465
+        
+        = nil (runtime.null)
+        agora run fib.agr  129.12s user 0.06s system 99% cpu 2:09.47 total
 
 fib.lua
 
@@ -105,10 +94,13 @@ fib.lua
 
 .. code-block:: bash
 
-       $ time glua fib.lua
-       832040
-       
-       real    0m1.248s
-       user    0m0.015s
-       sys     0m0.187s
+        % time go-lua fib.lua
+        9227465
+        go-lua fib.lua  13.48s user 0.01s system 99% cpu 13.528 total
+        
+        
+         % time glua fib.lua
+        9227465
+        glua fib.lua  9.82s user 0.00s system 99% cpu 9.843 total
+
 
