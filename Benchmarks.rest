@@ -1,27 +1,38 @@
 ----------------------------------------------------------------
 fib(35) 
 ----------------------------------------------------------------
-Performance measurements in script languages on Go.
 
-Machine: Ubuntu14.04 vCPU:1, Memory:512MB on i5-2520M, 4GB, Windows7
+Machine: Windows7 64bit CPU:2, Memory:8GB
 
-Go version: 1.5
+Go version: 1.7
+
+Script languages implemented in pure Go
 
 - `otto <https://github.com/robertkrimen/otto>`_
 - `anko <https://github.com/mattn/anko>`_
-- `agora <https://github.com/PuerkitoBio/agora/>`_
 - `go-lua <https://github.com/Shopify/go-lua>`_
-- GopherLua
+- **GopherLua**
+
+Other script languages
+
+- lua5.1.4
+- Python3.4
 
 ================ ========================= 
  prog              time
 ================ ========================= 
- otto              277.96s
- anko              218.47s
- agora             129.12s
- go-lua            13.48s
- GopherLua         9.82s
+ anko              182.73s
+ otto              173.32s
+ go-lua            8.13s
+ Python3.4         5.84s
+ **GopherLua**   **5.40s**
+ lua5.1.4          1.71s
 ================ =========================
+
+.. image:: http://g.gravizo.com/g?@gravizosvg{"svg":{"@height":"420","@width":"400","g":[{"@stroke":"black","@stroke-width":"3","@fill":"black","rect":[{"@id":"r-anko","@x":"20","@y":"4","@width":"10","@height":"366"},{"@id":"r-otto","@x":"80","@y":"23","@width":"10","@height":"347"},{"@id":"r-golua","@x":"140","@y":"354","@width":"10","@height":"16"},{"@id":"r-python34","@x":"200","@y":"358","@width":"10","@height":"12"},{"@id":"r-lua","@x":"320","@y":"366","@width":"10","@height":"4"}]},{"@stroke":"red","@stroke-width":"3","@fill":"red","rect":[{"@id":"r-gopher-lua","@x":"260","@y":"359","@width":"10","@height":"11"}]},{"@font-size":"15","@font-family":"sans-serif","@fill":"black","@stroke":"none","@text-anchor":"middle","text":[{"@x":"20","@y":"390","@dy":"15","$":"anko"},{"@x":"80","@y":"390","$":"otto"},{"@x":"140","@y":"390","@dy":"15","$":"go-lua"},{"@x":"200","@y":"390","$":"python34"},{"@x":"260","@y":"390","@dy":"15","$":"gopher-lua"},{"@x":"320","@y":"390","$":"lua5.1.4"}]}]}}
+
+
+
 
 fib.js
 
@@ -38,7 +49,7 @@ fib.js
 
         % time otto fib.js
         9227465
-        otto fib.js  277.96s user 0.25s system 99% cpu 4:38.73 total
+        otto fib.js  0.01s user 0.00s system 0% cpu 2:53.32 total
 
 fib.ank
 
@@ -57,30 +68,9 @@ fib.ank
 
         % time anko fib.ank
         9227465
-        anko fib.ank  218.47s user 0.20s system 99% cpu 3:39.07 total
+        anko fib.ank  0.00s user 0.23s system 0% cpu 3:02.73 total
 
-fib.agr
 
-.. code-block:: 
-
-    fmt := import("fmt")
-    
-    func fib(n) {
-      if n < 2 {
-        return n
-      }
-      return fib(n-2) + fib(n-1)
-    }
-    
-    fmt.Println(fib(35))
-
-.. code-block:: bash
-
-         % time agora run fib.agr
-        9227465
-        
-        = nil (runtime.null)
-        agora run fib.agr  129.12s user 0.06s system 99% cpu 2:09.47 total
 
 fib.lua
 
@@ -97,11 +87,35 @@ fib.lua
 
         % time go-lua fib.lua
         9227465
-        go-lua fib.lua  13.48s user 0.01s system 99% cpu 13.528 total
+        go-lua fib.lua  0.00s user 0.08s system 0% cpu 8.129 total
         
-        
-         % time glua fib.lua
+        % time glua fib.lua
         9227465
-        glua fib.lua  9.82s user 0.00s system 99% cpu 9.843 total
+        glua fib.lua  0.01s user 0.00s system 0% cpu 5.403 total
 
+        % lua -v
+        Lua 5.1.4  Copyright (C) 1994-2008 Lua.org, PUC-Rio
+         % time lua fib.lua
+        9227465
+        lua fib.lua  0.00s user 0.00s system 0% cpu 1.714 total
+
+
+fib.py
+
+.. code-block:: python
+
+        local function fib(n)
+            if n < 2 then return n end
+            return fib(n - 2) + fib(n - 1)
+        end
+        
+        print(fib(35))
+
+.. code-block:: bash
+
+        % python34 --version
+        Python 3.4.3
+         % time python34 fib.py
+        9227465
+        python34 fib.py  0.00s user 0.07s system 1% cpu 5.846 total
 
