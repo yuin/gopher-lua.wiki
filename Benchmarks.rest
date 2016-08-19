@@ -29,46 +29,56 @@ Other script languages
  lua5.1.4          1.71s
 ================ =========================
 
-.. image:: http://g.gravizo.com/g?@gravizosvg{"svg":{"@height":"420","@width":"400","g":[{"@stroke":"black","@stroke-width":"3","@fill":"black","rect":[{"@id":"r-anko","@x":"20","@y":"4","@width":"10","@height":"366"},{"@id":"r-otto","@x":"80","@y":"23","@width":"10","@height":"347"},{"@id":"r-golua","@x":"140","@y":"354","@width":"10","@height":"16"},{"@id":"r-python34","@x":"200","@y":"358","@width":"10","@height":"12"},{"@id":"r-lua","@x":"320","@y":"366","@width":"10","@height":"4"}]},{"@stroke":"red","@stroke-width":"3","@fill":"red","rect":[{"@id":"r-gopher-lua","@x":"260","@y":"359","@width":"10","@height":"11"}]},{"@font-size":"15","@font-family":"sans-serif","@fill":"black","@stroke":"none","@text-anchor":"middle","text":[{"@x":"20","@y":"390","@dy":"15","$":"anko"},{"@x":"80","@y":"390","$":"otto"},{"@x":"140","@y":"390","@dy":"15","$":"go-lua"},{"@x":"200","@y":"390","$":"python34"},{"@x":"260","@y":"390","@dy":"15","$":"gopher-lua"},{"@x":"320","@y":"390","$":"lua5.1.4"}]}]}}
+.. image:: http://g.gravizo.com/g?@gravizosvg{"svg":{"@height":"420","@width":"420","path":[{"@d":"M%2010%20372%20l%20370%200","@stroke":"black","@stroke-width":"1","@fill":"none"},{"@d":"M380%20372%20l%200%20-370","@stroke":"black","@stroke-width":"1","@fill":"none"}],"g":[{"@stroke":"black","@stroke-width":"3","@fill":"black","rect":[{"@id":"r-anko","@x":"20","@y":"4","@width":"10","@height":"366"},{"@id":"r-otto","@x":"80","@y":"23","@width":"10","@height":"347"},{"@id":"r-golua","@x":"140","@y":"354","@width":"10","@height":"16"},{"@id":"r-python34","@x":"200","@y":"358","@width":"10","@height":"12"},{"@id":"r-lua","@x":"320","@y":"366","@width":"10","@height":"4"}]},{"@stroke":"red","@stroke-width":"3","@fill":"red","rect":[{"@id":"r-gopher-lua","@x":"260","@y":"359","@width":"10","@height":"11"}]},{"@font-size":"15","@font-family":"sans-serif","@fill":"black","@stroke":"none","@text-anchor":"middle","text":[{"@x":"20","@y":"390","@dy":"15","$":"anko"},{"@x":"80","@y":"390","$":"otto"},{"@x":"140","@y":"390","@dy":"15","$":"go-lua"},{"@x":"200","@y":"390","$":"python34"},{"@x":"260","@y":"390","@dy":"15","$":"gopher-lua"},{"@x":"320","@y":"390","$":"lua5.1.4"},{"@x":"390","@y":"370","$":"0s"},{"@x":"390","@y":"350","$":"10s"},{"@x":"390","@y":"310","$":"30s"},{"@x":"390","@y":"250","$":"60s"},{"@x":"390","@y":"130","$":"120s"},{"@x":"390","@y":"10","$":"180s"}]}]}}
 
 .. raw::
-            @gravizosvg
-            {
-              "svg": {
-                "@height": "420",
-                "@width": "400",
-                 "g": [
-                  { "@stroke": "black",  "@stroke-width": "3",  "@fill": "black",
-                    "rect": [  
-                        {  "@id": "r-anko",  "@x": "20",  "@y": "4",  "@width": "10", "@height": "366"  },
-                        {  "@id": "r-otto",  "@x": "80",  "@y": "23",  "@width": "10", "@height": "347"  },
-                        {  "@id": "r-golua",  "@x": "140",  "@y": "354",  "@width": "10", "@height": "16"  },
-                        {  "@id": "r-python34",  "@x": "200",  "@y": "358",  "@width": "10", "@height": "12"  },
-                        {  "@id": "r-lua",  "@x": "320",  "@y": "366",  "@width": "10", "@height": "4" }
-                    ]
-                  },
-                  { "@stroke": "red",  "@stroke-width": "3",  "@fill": "red",
-                    "rect": [  
-                        {  "@id": "r-gopher-lua",  "@x": "260",  "@y": "359",  "@width": "10", "@height": "11" }
-                    ]
-                  },
-                  {
-                    "@font-size": "15",  "@font-family": "sans-serif", "@fill": "black", "@stroke": "none",  "@text-anchor": "middle",
-                    "text": [
-                        { "@x": "20",  "@y": "390",  "@dy" : "15", "$": "anko" },
-                        { "@x": "80",  "@y": "390",  "$": "otto" },
-                        { "@x": "140",  "@y": "390", "@dy" : "15", "$": "go-lua" },
-                        { "@x": "200",  "@y": "390", "$": "python34" },
-                        { "@x": "260",  "@y": "390", "@dy" : "15", "$": "gopher-lua" },
-                        { "@x": "320",  "@y": "390", "$": "lua5.1.4" }
-                    ]
-                  }
+        @gravizosvg
+        {
+          "svg": {
+            "@height": "420",
+            "@width": "420",
+            "path": [
+              { "@d": "M 10 372 l 370 0",  "@stroke": "black",
+                "@stroke-width": "1",  "@fill": "none" },
+              { "@d": "M 380 372 l 0 -370",  "@stroke": "black",
+                "@stroke-width": "1",  "@fill": "none" }
+            ],
+             "g": [
+              { "@stroke": "black",  "@stroke-width": "3",  "@fill": "black",
+                "rect": [  
+                    {  "@id": "r-anko",  "@x": "20",  "@y": "4",  "@width": "10", "@height": "366"  },
+                    {  "@id": "r-otto",  "@x": "80",  "@y": "23",  "@width": "10", "@height": "347"  },
+                    {  "@id": "r-golua",  "@x": "140",  "@y": "354",  "@width": "10", "@height": "16"  },
+                    {  "@id": "r-python34",  "@x": "200",  "@y": "358",  "@width": "10", "@height": "12"  },
+                    {  "@id": "r-lua",  "@x": "320",  "@y": "366",  "@width": "10", "@height": "4" }
+                ]
+              },
+              { "@stroke": "red",  "@stroke-width": "3",  "@fill": "red",
+                "rect": [  
+                    {  "@id": "r-gopher-lua",  "@x": "260",  "@y": "359",  "@width": "10", "@height": "11" }
+                ]
+              },
+              {
+                "@font-size": "15",  "@font-family": "sans-serif", "@fill": "black", "@stroke": "none",  "@text-anchor": "middle",
+                "text": [
+                    { "@x": "20",  "@y": "390",  "@dy" : "15", "$": "anko" },
+                    { "@x": "80",  "@y": "390",  "$": "otto" },
+                    { "@x": "140",  "@y": "390", "@dy" : "15", "$": "go-lua" },
+                    { "@x": "200",  "@y": "390", "$": "python34" },
+                    { "@x": "260",  "@y": "390", "@dy" : "15", "$": "gopher-lua" },
+                    { "@x": "320",  "@y": "390", "$": "lua5.1.4" },
+        
+                    { "@x": "390",  "@y": "370", "$": "0s" },
+                    { "@x": "390",  "@y": "350", "$": "10s" },
+                    { "@x": "390",  "@y": "310", "$": "30s" },
+                    { "@x": "390",  "@y": "250", "$": "60s" },
+                    { "@x": "390",  "@y": "130", "$": "120s"},
+                    { "@x": "390",  "@y": "10",  "$": "180s" }
                 ]
               }
-            }
-
-
-
+            ]
+          }
+        }
 
 fib.js
 
