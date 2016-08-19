@@ -31,6 +31,42 @@ Other script languages
 
 .. image:: http://g.gravizo.com/g?@gravizosvg{"svg":{"@height":"420","@width":"400","g":[{"@stroke":"black","@stroke-width":"3","@fill":"black","rect":[{"@id":"r-anko","@x":"20","@y":"4","@width":"10","@height":"366"},{"@id":"r-otto","@x":"80","@y":"23","@width":"10","@height":"347"},{"@id":"r-golua","@x":"140","@y":"354","@width":"10","@height":"16"},{"@id":"r-python34","@x":"200","@y":"358","@width":"10","@height":"12"},{"@id":"r-lua","@x":"320","@y":"366","@width":"10","@height":"4"}]},{"@stroke":"red","@stroke-width":"3","@fill":"red","rect":[{"@id":"r-gopher-lua","@x":"260","@y":"359","@width":"10","@height":"11"}]},{"@font-size":"15","@font-family":"sans-serif","@fill":"black","@stroke":"none","@text-anchor":"middle","text":[{"@x":"20","@y":"390","@dy":"15","$":"anko"},{"@x":"80","@y":"390","$":"otto"},{"@x":"140","@y":"390","@dy":"15","$":"go-lua"},{"@x":"200","@y":"390","$":"python34"},{"@x":"260","@y":"390","@dy":"15","$":"gopher-lua"},{"@x":"320","@y":"390","$":"lua5.1.4"}]}]}}
 
+.. raw::
+            @gravizosvg
+            {
+              "svg": {
+                "@height": "420",
+                "@width": "400",
+                 "g": [
+                  { "@stroke": "black",  "@stroke-width": "3",  "@fill": "black",
+                    "rect": [  
+                        {  "@id": "r-anko",  "@x": "20",  "@y": "4",  "@width": "10", "@height": "366"  },
+                        {  "@id": "r-otto",  "@x": "80",  "@y": "23",  "@width": "10", "@height": "347"  },
+                        {  "@id": "r-golua",  "@x": "140",  "@y": "354",  "@width": "10", "@height": "16"  },
+                        {  "@id": "r-python34",  "@x": "200",  "@y": "358",  "@width": "10", "@height": "12"  },
+                        {  "@id": "r-lua",  "@x": "320",  "@y": "366",  "@width": "10", "@height": "4" }
+                    ]
+                  },
+                  { "@stroke": "red",  "@stroke-width": "3",  "@fill": "red",
+                    "rect": [  
+                        {  "@id": "r-gopher-lua",  "@x": "260",  "@y": "359",  "@width": "10", "@height": "11" }
+                    ]
+                  },
+                  {
+                    "@font-size": "15",  "@font-family": "sans-serif", "@fill": "black", "@stroke": "none",  "@text-anchor": "middle",
+                    "text": [
+                        { "@x": "20",  "@y": "390",  "@dy" : "15", "$": "anko" },
+                        { "@x": "80",  "@y": "390",  "$": "otto" },
+                        { "@x": "140",  "@y": "390", "@dy" : "15", "$": "go-lua" },
+                        { "@x": "200",  "@y": "390", "$": "python34" },
+                        { "@x": "260",  "@y": "390", "@dy" : "15", "$": "gopher-lua" },
+                        { "@x": "320",  "@y": "390", "$": "lua5.1.4" }
+                    ]
+                  }
+                ]
+              }
+            }
+
 
 
 
